@@ -1,0 +1,7 @@
+本书体积超过 GitHub 仓库能放的上限，已经移到 Release 存放。
+
+下载页：
+https://github.com/heaventorn/Left-lib/releases/tag/big-books
+
+对应文件：
+qingchun-cong-wenge-zhanhuo-zouguo.pdf

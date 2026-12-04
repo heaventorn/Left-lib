@@ -1,0 +1,10 @@
+本书体积超过 GitHub 仓库能放的上限，已经移到 Release 存放。
+
+下载页：
+https://github.com/heaventorn/Left-lib/releases/tag/big-books
+
+对应文件：
+qinli-jixu-geming-shijian-shang.pdf
+qinli-jixu-geming-shijian-xia.pdf
+
+上、下册各对应一个文件。
