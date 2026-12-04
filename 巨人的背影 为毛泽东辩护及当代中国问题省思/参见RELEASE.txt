@@ -1,7 +1,7 @@
 本书体积超过 GitHub 仓库能放的上限，已经移到 Release 存放。
 
-下载页：
-https://github.com/heaventorn/Left-lib/releases/tag/big-books
+直接下载：
+https://github.com/heaventorn/Left-lib/releases/download/big-books/juren-de-beiying-dong-yuzhen.pdf
 
-对应文件：
-juren-de-beiying-dong-yuzhen.pdf
+全部大书都在这里：
+https://github.com/heaventorn/Left-lib/releases/tag/big-books
