@@ -1,0 +1,14 @@
+本书体积超过 GitHub 仓库能放的上限，已经移到 Release 存放。
+
+直接下载：
+https://github.com/heaventorn/Left-lib/releases/download/big-books/lenin-quanji-v2-1-30.zip
+https://github.com/heaventorn/Left-lib/releases/download/big-books/lenin-quanji-v2-31-53.zip
+
+两个包各自独立，不是分卷，分别解压就行，不用拼、不用 7-Zip。
+
+第一包第 1—30 卷，30 个 PDF。第二包第 31—53 卷，23 个 PDF。合起来 53 卷齐。
+
+版本 II，文字版，每卷带完整书签。
+
+全部大书都在这里：
+https://github.com/heaventorn/Left-lib/releases/tag/big-books
