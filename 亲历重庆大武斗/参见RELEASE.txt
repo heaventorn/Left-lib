@@ -1,10 +1,9 @@
 本书体积超过 GitHub 仓库能放的上限，已经移到 Release 存放。
 
 直接下载：
-https://github.com/heaventorn/Left-lib/releases/download/big-books/qinli-chongqing-dawudou.pdf.7z.001
-https://github.com/heaventorn/Left-lib/releases/download/big-books/qinli-chongqing-dawudou.pdf.7z.002
+https://github.com/heaventorn/Left-lib/releases/download/big-books/qinli-chongqing-dawudou.pdf
 
-两卷都要下，放在同一个目录里，用 7-Zip 解第一卷。
+一个文件就是全本，400 页，143 MB。点开直接看，不用解压，不用拼卷。
 
 全部大书都在这里：
 https://github.com/heaventorn/Left-lib/releases/tag/big-books
