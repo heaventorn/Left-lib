@@ -1,0 +1,9 @@
+本书体积超过 GitHub 仓库能放的上限，已经移到 Release 存放。
+
+直接下载：
+https://github.com/heaventorn/Left-lib/releases/download/big-books/through-a-glass-darkly.pdf
+
+一个文件就是全本，145 页，67 MB。点开直接看，不用解压，不用拼卷。
+
+全部大书都在这里：
+https://github.com/heaventorn/Left-lib/releases/tag/big-books

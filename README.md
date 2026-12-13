@@ -58,6 +58,9 @@
 - `中国共产主义的来世/`：克里斯蒂安·索拉切、伊万·弗兰切斯基尼、尼古拉斯·卢贝尔《中国共产主义的来世：从毛泽东到习近平的政治概念》（PDF，506 页，34.2 MB；体积超限，见 Release）
 - `艾思奇讲稿选/`：艾思奇《艾思奇讲稿选》（2023 年 10 月精校版，文字版；PDF，918 页，5.4 MB）
 - `列宁全集/`：列宁《列宁全集》（版本 II，文字版，完整书签；第 1—53 卷，53 个 PDF，分上下两包共 123 MB；体积超限，见 Release）
+- `百日武斗——清华大学的文化大革命/`：威廉·韩丁（William Hinton）《百日武斗——清华大学的文化大革命》（Hundred Day War: The Cultural Revolution at Tsinghua University；PDF，182 页，1.7 MB）
+- `中国转折点——论文化大革命/`：威廉·韩丁（William Hinton）《中国转折点——论文化大革命》（Turning Point in China: An Essay on the Cultural Revolution；PDF，155 页，3.7 MB）
+- `透过一面暗镜——美国人看中国革命/`：威廉·韩丁（William Hinton）《透过一面暗镜——美国人对中国革命的看法》（Through a Glass Darkly: American Views of the Chinese Revolution；PDF，145 页，67 MB；体积超限，见 Release）
 
 ## 附加文件
 
