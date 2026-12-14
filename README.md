@@ -62,6 +62,8 @@
 - `中国转折点——论文化大革命/`：威廉·韩丁（William Hinton）《中国转折点——论文化大革命》（Turning Point in China: An Essay on the Cultural Revolution；PDF，155 页，3.7 MB）
 - `透过一面暗镜——美国人看中国革命/`：威廉·韩丁（William Hinton）《透过一面暗镜——美国人对中国革命的看法》（Through a Glass Darkly: American Views of the Chinese Revolution；PDF，145 页，67 MB；体积超限，见 Release）
 
+- `雾锁中国——中国大陆控制媒体策略大揭秘/`：何清涟《雾锁中国——中国大陆控制媒体策略大揭秘》（黎明文化事业股份有限公司，2006 年 5 月初版；PDF，380 页，2.1 MB）
+
 ## 附加文件
 
 - `资料站链接总表-2026-11-17.txt`：文库类站点、存档工具、极右研究机构、官方列恐名单的链接与实测状态。
